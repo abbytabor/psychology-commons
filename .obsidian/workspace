@@ -1,0 +1,144 @@
+{
+  "main": {
+    "id": "fd84e83e397dbb75",
+    "type": "split",
+    "children": [
+      {
+        "id": "1a51ae8d99608159",
+        "type": "leaf",
+        "state": {
+          "type": "markdown",
+          "state": {
+            "file": "community tech.md",
+            "mode": "source",
+            "source": false
+          }
+        }
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "41f4450585aa6d4d",
+    "type": "split",
+    "children": [
+      {
+        "id": "2e07b5d401dfd7d4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ce973c1876c0c6a3",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {}
+            }
+          },
+          {
+            "id": "a6ddcc54197e080e",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "commons",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "793b0638313121ff",
+            "type": "leaf",
+            "state": {
+              "type": "starred",
+              "state": {}
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "e5b098c23e9b35cf",
+    "type": "split",
+    "children": [
+      {
+        "id": "becc171746d45d19",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "053072264ae4a89c",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "community tech.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "201e78c670fdf2b7",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "community tech.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "77743ef5a2e2b77b",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              }
+            }
+          },
+          {
+            "id": "1f594c8c284240ce",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "community tech.md"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "active": "1a51ae8d99608159",
+  "lastOpenFiles": [
+    "IDEAS/Infrastructure for correspondence.md",
+    "REFERENCE/serendipity.md",
+    "IDEAS/technological anthropology.md",
+    "To do list.md",
+    "REFERENCE/Michel Serres.md",
+    "REFERENCE/heterotopias.md",
+    "REFERENCE/The Natural Contact.md",
+    "REFERENCE/extended mind.md",
+    "REFERENCE/Peter Johnson.md",
+    "REFERENCE/food equity.md"
+  ]
+}

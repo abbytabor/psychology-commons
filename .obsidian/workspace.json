@@ -1,0 +1,210 @@
+{
+  "main": {
+    "id": "057bbb3f4e8f8ae4",
+    "type": "split",
+    "children": [
+      {
+        "id": "7f0000615648c248",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "62626b80bb6f1b4d",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "b308f63e6cd969d3",
+    "type": "split",
+    "children": [
+      {
+        "id": "c380e1540fc6ccf9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b96effeb2a5fcb53",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "56e047de04e84a57",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "a674747efcb4f111",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "38679ebb60d5f6ec",
+    "type": "split",
+    "children": [
+      {
+        "id": "2908d63a0190cfa3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0761700352951a68",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Key Institutions & Individuals.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Key Institutions & Individuals"
+            }
+          },
+          {
+            "id": "4b767c491604310c",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Key Institutions & Individuals.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Key Institutions & Individuals"
+            }
+          },
+          {
+            "id": "7f73d91d61a1822d",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "53c5cacdd96c0ace",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          },
+          {
+            "id": "aceb831c8b256b1f",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "random-note:Open random note": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "62626b80bb6f1b4d",
+  "lastOpenFiles": [
+    "Zettlekasten method.md",
+    "Programme Knowledge Commons",
+    "Programme Knowledge Commons.md",
+    "Programme Knowledge Commons",
+    "Templates/Idea Development Note.md",
+    "Templates/Idea Template.md",
+    "Templates/On The Fly Note.md",
+    "Anna Bornioli_Gender Public space.md",
+    "Key Institutions & Individuals.md",
+    "REFERENCE/affordances.md",
+    "Visualities_Hattam.md",
+    "CONSOLIDATED IDEAS/technological anthropology.md",
+    "CONSOLIDATED IDEAS/Infrastructure for correspondence.md",
+    "AnthropologyLecs/ATP_Lec 2_Applied Anthropology II.md",
+    "REFERENCE/serendipity.md",
+    "REFERENCE/heterotopias.md",
+    "REFERENCE/Gilles Deleuze.md",
+    "REFERENCE/food equity.md",
+    "REFERENCE/FEW network.md",
+    "AnthropologyLecs/ATP_Lec8_The Future of Work.md",
+    "AnthropologyLecs/ATP_Lec7_AI_LLMs.md",
+    "AnthropologyLecs/ATP_Lec3_Us doing development over there.md",
+    "AnthropologyLecs/ATP_Lec1_Applied Anthropology I.md",
+    "AnthropologyLecs/ATP_Lec_6_Ethnographic Animation.md",
+    "World Literature_wk2.md",
+    "What is at stake?.md",
+    "Meshwork.md"
+  ]
+}
